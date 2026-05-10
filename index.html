@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WebGL Plasma Demo</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <canvas id="glcanvas"></canvas>
+    <div id="ui">
+        <h1>Plasma Generator</h1>
+        <p><strong>Left Click</strong> to inject a ripple.</p>
+        <p><strong>Spacebar</strong> to morph color palette.</p>
+        <p><strong>P Key</strong> to morph pattern.</p>
+        <p><strong>Arrows</strong> to adjust speed & scale.</p>
+        <div id="status">
+            Speed: <span id="speed-val">1.0</span> | 
+            Scale: <span id="scale-val">3.0</span> | 
+            Palette: <span id="palette-val">0</span> |
+            Pattern: <span id="pattern-val">0</span>
+        </div>
+    </div>
+    <script src="main.js"></script>
+</body>
+</html>
